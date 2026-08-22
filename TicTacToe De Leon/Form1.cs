@@ -1,7 +1,12 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
 using System.Data;
+using System.Drawing;
 using System.Linq;
+using System.Text;
 using System.Threading;
+using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace TicTacToe
@@ -10,6 +15,10 @@ namespace TicTacToe
     {
         private const string PLAYER = "X";
         private const string CPU = "O";
+
+        private int playerScore = 0;
+        private int cpuScore = 0;
+
         private Button[] buttons;
 
         private int[][] winningCombinations = new int[][]
@@ -155,7 +164,6 @@ namespace TicTacToe
             }
         }
 
-
         private bool CheckWinner()
         {
             foreach (var combo in winningCombinations)
@@ -163,16 +171,16 @@ namespace TicTacToe
                 //Player Win
                 if (combo.All(i => buttons[i - 1].Text == PLAYER))
                 {
-                    MessageBox.Show("Player Wins!");
-                    ClearGame();
+                    HighlightWinningCombination(combo);
+                    CountWin(PLAYER);
                     return true;
                 }
 
                 //CPU Win
                 if (combo.All(i => buttons[i - 1].Text == CPU))
                 {
-                    MessageBox.Show("CPU Wins!");
-                    ClearGame();
+                    HighlightWinningCombination(combo);
+                    CountWin(CPU);
                     return true;
                 }
             }
@@ -187,6 +195,38 @@ namespace TicTacToe
             return false;
         }
 
+        private void HighlightWinningCombination(int[] combo)
+        {
+            foreach (var i in combo)
+                buttons[i - 1].BackColor = Color.HotPink;
+
+            Application.DoEvents();
+            Thread.Sleep(2000);
+
+            foreach (var i in combo)
+                buttons[i - 1].BackColor = Color.MediumPurple;
+        }
+
+        private void CountWin(string winner)
+        {
+            if (winner == PLAYER) playerScore++;
+            else if (winner == CPU) cpuScore++;
+            lbl_PlayerScore.Text = playerScore.ToString();
+            lbl_ComputerScore.Text = cpuScore.ToString();
+
+            if (playerScore == 3 || cpuScore == 3)
+            {
+                string message = playerScore == 3 ? "Player Wins the Game!" : "Computer Wins the Game!";
+                MessageBox.Show(message);
+                playerScore = 0;
+                cpuScore = 0;
+                lbl_PlayerScore.Text = playerScore.ToString();
+                lbl_ComputerScore.Text = cpuScore.ToString();
+                Thread.Sleep(1000);
+            }
+
+            ClearGame();
+        }
 
         private void ClearGame()
         {
