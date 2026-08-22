@@ -28,211 +28,224 @@
 		/// </summary>
 		private void InitializeComponent()
 		{
-			this.button1 = new System.Windows.Forms.Button();
-			this.button2 = new System.Windows.Forms.Button();
-			this.button3 = new System.Windows.Forms.Button();
-			this.button4 = new System.Windows.Forms.Button();
-			this.button5 = new System.Windows.Forms.Button();
-			this.button6 = new System.Windows.Forms.Button();
-			this.button7 = new System.Windows.Forms.Button();
-			this.button8 = new System.Windows.Forms.Button();
-			this.button9 = new System.Windows.Forms.Button();
-			this.label1 = new System.Windows.Forms.Label();
-			this.label2 = new System.Windows.Forms.Label();
-			this.label3 = new System.Windows.Forms.Label();
-			this.label4 = new System.Windows.Forms.Label();
-			this.SuspendLayout();
-			// 
-			// button1
-			// 
-			this.button1.BackColor = System.Drawing.Color.Yellow;
-			this.button1.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button1.ForeColor = System.Drawing.Color.Brown;
-			this.button1.Location = new System.Drawing.Point(361, 188);
-			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(97, 83);
-			this.button1.TabIndex = 0;
-			this.button1.Text = "Y";
-			this.button1.UseVisualStyleBackColor = false;
-			// 
-			// button2
-			// 
-			this.button2.BackColor = System.Drawing.Color.Yellow;
-			this.button2.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button2.ForeColor = System.Drawing.Color.Brown;
-			this.button2.Location = new System.Drawing.Point(361, 301);
-			this.button2.Name = "button2";
-			this.button2.Size = new System.Drawing.Size(97, 83);
-			this.button2.TabIndex = 1;
-			this.button2.Text = "Y";
-			this.button2.UseVisualStyleBackColor = false;
-			// 
-			// button3
-			// 
-			this.button3.BackColor = System.Drawing.Color.Yellow;
-			this.button3.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button3.ForeColor = System.Drawing.Color.Brown;
-			this.button3.Location = new System.Drawing.Point(484, 188);
-			this.button3.Name = "button3";
-			this.button3.Size = new System.Drawing.Size(97, 83);
-			this.button3.TabIndex = 2;
-			this.button3.Text = "Y";
-			this.button3.UseVisualStyleBackColor = false;
-			// 
-			// button4
-			// 
-			this.button4.BackColor = System.Drawing.Color.Yellow;
-			this.button4.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button4.ForeColor = System.Drawing.Color.Brown;
-			this.button4.Location = new System.Drawing.Point(484, 301);
-			this.button4.Name = "button4";
-			this.button4.Size = new System.Drawing.Size(97, 83);
-			this.button4.TabIndex = 3;
-			this.button4.Text = "Y";
-			this.button4.UseVisualStyleBackColor = false;
-			// 
-			// button5
-			// 
-			this.button5.BackColor = System.Drawing.Color.Yellow;
-			this.button5.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button5.ForeColor = System.Drawing.Color.Brown;
-			this.button5.Location = new System.Drawing.Point(610, 188);
-			this.button5.Name = "button5";
-			this.button5.Size = new System.Drawing.Size(97, 83);
-			this.button5.TabIndex = 4;
-			this.button5.Text = "Y";
-			this.button5.UseVisualStyleBackColor = false;
-			// 
-			// button6
-			// 
-			this.button6.BackColor = System.Drawing.Color.Yellow;
-			this.button6.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button6.ForeColor = System.Drawing.Color.Brown;
-			this.button6.Location = new System.Drawing.Point(610, 301);
-			this.button6.Name = "button6";
-			this.button6.Size = new System.Drawing.Size(97, 83);
-			this.button6.TabIndex = 5;
-			this.button6.Text = "Y";
-			this.button6.UseVisualStyleBackColor = false;
-			// 
-			// button7
-			// 
-			this.button7.BackColor = System.Drawing.Color.Yellow;
-			this.button7.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button7.ForeColor = System.Drawing.Color.Brown;
-			this.button7.Location = new System.Drawing.Point(361, 416);
-			this.button7.Name = "button7";
-			this.button7.Size = new System.Drawing.Size(97, 83);
-			this.button7.TabIndex = 6;
-			this.button7.Text = "Y";
-			this.button7.UseVisualStyleBackColor = false;
-			// 
-			// button8
-			// 
-			this.button8.BackColor = System.Drawing.Color.Yellow;
-			this.button8.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button8.ForeColor = System.Drawing.Color.Brown;
-			this.button8.Location = new System.Drawing.Point(484, 416);
-			this.button8.Name = "button8";
-			this.button8.Size = new System.Drawing.Size(97, 83);
-			this.button8.TabIndex = 7;
-			this.button8.Text = "Y";
-			this.button8.UseVisualStyleBackColor = false;
-			// 
-			// button9
-			// 
-			this.button9.BackColor = System.Drawing.Color.Yellow;
-			this.button9.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button9.ForeColor = System.Drawing.Color.Brown;
-			this.button9.Location = new System.Drawing.Point(610, 416);
-			this.button9.Name = "button9";
-			this.button9.Size = new System.Drawing.Size(97, 83);
-			this.button9.TabIndex = 8;
-			this.button9.Text = "Y";
-			this.button9.UseVisualStyleBackColor = false;
-			// 
-			// label1
-			// 
-			this.label1.AutoSize = true;
-			this.label1.Font = new System.Drawing.Font("Georgia", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(225, 19);
-			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(253, 56);
-			this.label1.TabIndex = 9;
-			this.label1.Text = "PLAYER:";
-			// 
-			// label2
-			// 
-			this.label2.AutoSize = true;
-			this.label2.Font = new System.Drawing.Font("Georgia", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(270, 93);
-			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(150, 56);
-			this.label2.TabIndex = 10;
-			this.label2.Text = "CPU:";
-			// 
-			// label3
-			// 
-			this.label3.AutoSize = true;
-			this.label3.Font = new System.Drawing.Font("Georgia", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label3.Location = new System.Drawing.Point(474, 19);
-			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(58, 56);
-			this.label3.TabIndex = 11;
-			this.label3.Text = "0";
-			// 
-			// label4
-			// 
-			this.label4.AutoSize = true;
-			this.label4.Font = new System.Drawing.Font("Georgia", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label4.Location = new System.Drawing.Point(474, 93);
-			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(58, 56);
-			this.label4.TabIndex = 12;
-			this.label4.Text = "0";
-			// 
-			// Form1
-			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.BackColor = System.Drawing.SystemColors.MenuHighlight;
-			this.ClientSize = new System.Drawing.Size(1146, 648);
-			this.Controls.Add(this.label4);
-			this.Controls.Add(this.label3);
-			this.Controls.Add(this.label2);
-			this.Controls.Add(this.label1);
-			this.Controls.Add(this.button9);
-			this.Controls.Add(this.button8);
-			this.Controls.Add(this.button7);
-			this.Controls.Add(this.button6);
-			this.Controls.Add(this.button5);
-			this.Controls.Add(this.button4);
-			this.Controls.Add(this.button3);
-			this.Controls.Add(this.button2);
-			this.Controls.Add(this.button1);
-			this.Name = "Form1";
-			this.Text = "Form1";
-			this.Load += new System.EventHandler(this.Form1_Load);
-			this.ResumeLayout(false);
-			this.PerformLayout();
+            this.b1 = new System.Windows.Forms.Button();
+            this.b4 = new System.Windows.Forms.Button();
+            this.b2 = new System.Windows.Forms.Button();
+            this.b5 = new System.Windows.Forms.Button();
+            this.b3 = new System.Windows.Forms.Button();
+            this.b6 = new System.Windows.Forms.Button();
+            this.b7 = new System.Windows.Forms.Button();
+            this.b8 = new System.Windows.Forms.Button();
+            this.b9 = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.lbl_PlayerScore = new System.Windows.Forms.Label();
+            this.lbl_ComputerScore = new System.Windows.Forms.Label();
+            this.SuspendLayout();
+            // 
+            // b1
+            // 
+            this.b1.BackColor = System.Drawing.Color.Yellow;
+            this.b1.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.b1.ForeColor = System.Drawing.Color.Brown;
+            this.b1.Location = new System.Drawing.Point(481, 231);
+            this.b1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.b1.Name = "b1";
+            this.b1.Size = new System.Drawing.Size(96, 96);
+            this.b1.TabIndex = 0;
+            this.b1.Text = "Y";
+            this.b1.UseVisualStyleBackColor = false;
+            // 
+            // b4
+            // 
+            this.b4.BackColor = System.Drawing.Color.Yellow;
+            this.b4.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.b4.ForeColor = System.Drawing.Color.Brown;
+            this.b4.Location = new System.Drawing.Point(480, 335);
+            this.b4.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.b4.Name = "b4";
+            this.b4.Size = new System.Drawing.Size(96, 96);
+            this.b4.TabIndex = 1;
+            this.b4.Text = "Y";
+            this.b4.UseVisualStyleBackColor = false;
+            // 
+            // b2
+            // 
+            this.b2.BackColor = System.Drawing.Color.Yellow;
+            this.b2.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.b2.ForeColor = System.Drawing.Color.Brown;
+            this.b2.Location = new System.Drawing.Point(585, 231);
+            this.b2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.b2.Name = "b2";
+            this.b2.Size = new System.Drawing.Size(96, 96);
+            this.b2.TabIndex = 2;
+            this.b2.Text = "Y";
+            this.b2.UseVisualStyleBackColor = false;
+            // 
+            // b5
+            // 
+            this.b5.BackColor = System.Drawing.Color.Yellow;
+            this.b5.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.b5.ForeColor = System.Drawing.Color.Brown;
+            this.b5.Location = new System.Drawing.Point(584, 335);
+            this.b5.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.b5.Name = "b5";
+            this.b5.Size = new System.Drawing.Size(96, 96);
+            this.b5.TabIndex = 3;
+            this.b5.Text = "Y";
+            this.b5.UseVisualStyleBackColor = false;
+            // 
+            // b3
+            // 
+            this.b3.BackColor = System.Drawing.Color.Yellow;
+            this.b3.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.b3.ForeColor = System.Drawing.Color.Brown;
+            this.b3.Location = new System.Drawing.Point(688, 231);
+            this.b3.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.b3.Name = "b3";
+            this.b3.Size = new System.Drawing.Size(96, 96);
+            this.b3.TabIndex = 4;
+            this.b3.Text = "Y";
+            this.b3.UseVisualStyleBackColor = false;
+            // 
+            // b6
+            // 
+            this.b6.BackColor = System.Drawing.Color.Yellow;
+            this.b6.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.b6.ForeColor = System.Drawing.Color.Brown;
+            this.b6.Location = new System.Drawing.Point(688, 335);
+            this.b6.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.b6.Name = "b6";
+            this.b6.Size = new System.Drawing.Size(96, 96);
+            this.b6.TabIndex = 5;
+            this.b6.Text = "Y";
+            this.b6.UseVisualStyleBackColor = false;
+            // 
+            // b7
+            // 
+            this.b7.BackColor = System.Drawing.Color.Yellow;
+            this.b7.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.b7.ForeColor = System.Drawing.Color.Brown;
+            this.b7.Location = new System.Drawing.Point(481, 439);
+            this.b7.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.b7.Name = "b7";
+            this.b7.Size = new System.Drawing.Size(96, 96);
+            this.b7.TabIndex = 6;
+            this.b7.Text = "Y";
+            this.b7.UseVisualStyleBackColor = false;
+            // 
+            // b8
+            // 
+            this.b8.BackColor = System.Drawing.Color.Yellow;
+            this.b8.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.b8.ForeColor = System.Drawing.Color.Brown;
+            this.b8.Location = new System.Drawing.Point(584, 439);
+            this.b8.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.b8.Name = "b8";
+            this.b8.Size = new System.Drawing.Size(96, 96);
+            this.b8.TabIndex = 7;
+            this.b8.Text = "Y";
+            this.b8.UseVisualStyleBackColor = false;
+            // 
+            // b9
+            // 
+            this.b9.BackColor = System.Drawing.Color.Yellow;
+            this.b9.Font = new System.Drawing.Font("Yu Gothic UI", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.b9.ForeColor = System.Drawing.Color.Brown;
+            this.b9.Location = new System.Drawing.Point(689, 439);
+            this.b9.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.b9.Name = "b9";
+            this.b9.Size = new System.Drawing.Size(96, 96);
+            this.b9.TabIndex = 8;
+            this.b9.Text = "Y";
+            this.b9.UseVisualStyleBackColor = false;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Georgia", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(300, 23);
+            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(315, 69);
+            this.label1.TabIndex = 9;
+            this.label1.Text = "PLAYER:";
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Georgia", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(360, 114);
+            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(187, 69);
+            this.label2.TabIndex = 10;
+            this.label2.Text = "CPU:";
+            // 
+            // lbl_PlayerScore
+            // 
+            this.lbl_PlayerScore.AutoSize = true;
+            this.lbl_PlayerScore.Font = new System.Drawing.Font("Georgia", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_PlayerScore.Location = new System.Drawing.Point(632, 23);
+            this.lbl_PlayerScore.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_PlayerScore.Name = "lbl_PlayerScore";
+            this.lbl_PlayerScore.Size = new System.Drawing.Size(72, 69);
+            this.lbl_PlayerScore.TabIndex = 11;
+            this.lbl_PlayerScore.Text = "0";
+            // 
+            // lbl_ComputerScore
+            // 
+            this.lbl_ComputerScore.AutoSize = true;
+            this.lbl_ComputerScore.Font = new System.Drawing.Font("Georgia", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_ComputerScore.Location = new System.Drawing.Point(632, 114);
+            this.lbl_ComputerScore.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lbl_ComputerScore.Name = "lbl_ComputerScore";
+            this.lbl_ComputerScore.Size = new System.Drawing.Size(72, 69);
+            this.lbl_ComputerScore.TabIndex = 12;
+            this.lbl_ComputerScore.Text = "0";
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.MenuHighlight;
+            this.ClientSize = new System.Drawing.Size(1528, 798);
+            this.Controls.Add(this.lbl_ComputerScore);
+            this.Controls.Add(this.lbl_PlayerScore);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
+            this.Controls.Add(this.b9);
+            this.Controls.Add(this.b8);
+            this.Controls.Add(this.b7);
+            this.Controls.Add(this.b6);
+            this.Controls.Add(this.b3);
+            this.Controls.Add(this.b5);
+            this.Controls.Add(this.b2);
+            this.Controls.Add(this.b4);
+            this.Controls.Add(this.b1);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Name = "Form1";
+            this.Text = "Form1";
+            this.ResumeLayout(false);
+            this.PerformLayout();
 
 		}
 
 		#endregion
 
-		private System.Windows.Forms.Button button1;
-		private System.Windows.Forms.Button button2;
-		private System.Windows.Forms.Button button3;
-		private System.Windows.Forms.Button button4;
-		private System.Windows.Forms.Button button5;
-		private System.Windows.Forms.Button button6;
-		private System.Windows.Forms.Button button7;
-		private System.Windows.Forms.Button button8;
-		private System.Windows.Forms.Button button9;
-		private System.Windows.Forms.Label label1;
+		private System.Windows.Forms.Button b1;
+        private System.Windows.Forms.Button b4;
+        private System.Windows.Forms.Button b2;
+        private System.Windows.Forms.Button b5;
+        private System.Windows.Forms.Button b3;
+        private System.Windows.Forms.Button b6;
+        private System.Windows.Forms.Button b7;
+        private System.Windows.Forms.Button b8;
+        private System.Windows.Forms.Button b9;
+        private System.Windows.Forms.Label label1;
 		private System.Windows.Forms.Label label2;
-		private System.Windows.Forms.Label label3;
-		private System.Windows.Forms.Label label4;
+		private System.Windows.Forms.Label lbl_PlayerScore;
+        private System.Windows.Forms.Label lbl_ComputerScore;
 	}
 }
 
