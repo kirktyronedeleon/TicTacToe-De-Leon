@@ -159,12 +159,6 @@ namespace TicTacToe_De_Leon
                 Hit(btn, CPU);
             }
         }
-
-        private bool CheckWinner()
-        {
-            return false;
-        }
-
         private void ClearGame()
         {
             foreach (var button in buttons)
@@ -173,5 +167,37 @@ namespace TicTacToe_De_Leon
                 button.Enabled = true;
             }
         }
+
+        private bool CheckWinner()
+        {
+            foreach (var combo in winningCombinations)
+            {
+                //Player Win
+                if (combo.All(i => buttons[i - 1].Text == PLAYER))
+                {
+                    MessageBox.Show("Player Wins!");
+                    ClearGame();
+                    return true;
+                }
+
+                //CPU Win
+                if (combo.All(i => buttons[i - 1].Text == CPU))
+                {
+                    MessageBox.Show("CPU Wins!");
+                    ClearGame();
+                    return true;
+                }
+            }
+
+            if (buttons.All(btn => btn.Text != ""))
+            {
+                MessageBox.Show("It's a Draw!");
+                ClearGame();
+                return true;
+            }
+
+            return false;
+        }
+
     }
 }
