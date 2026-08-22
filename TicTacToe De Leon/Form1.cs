@@ -1,15 +1,10 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
 using System.Data;
-using System.Drawing;
 using System.Linq;
-using System.Text;
 using System.Threading;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace TicTacToe_De_Leon
+namespace TicTacToe
 {
     public partial class Form1 : Form
     {
@@ -30,6 +25,7 @@ namespace TicTacToe_De_Leon
             new int[] { 1, 5, 9 }, // Diagonal 1
             new int[] { 3, 5, 7 }  // Diagonal 2
         };
+
         public Form1()
         {
             InitializeComponent();
@@ -106,7 +102,6 @@ namespace TicTacToe_De_Leon
             else Prio2();
         }
 
-
         private void Prio2()
         {
             // HORIZONTAL
@@ -159,14 +154,7 @@ namespace TicTacToe_De_Leon
                 Hit(btn, CPU);
             }
         }
-        private void ClearGame()
-        {
-            foreach (var button in buttons)
-            {
-                button.Text = "";
-                button.Enabled = true;
-            }
-        }
+
 
         private bool CheckWinner()
         {
@@ -199,5 +187,14 @@ namespace TicTacToe_De_Leon
             return false;
         }
 
+
+        private void ClearGame()
+        {
+            foreach (var button in buttons)
+            {
+                button.Text = "";
+                button.Enabled = true;
+            }
+        }
     }
 }

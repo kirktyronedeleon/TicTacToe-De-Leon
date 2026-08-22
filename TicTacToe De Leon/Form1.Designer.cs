@@ -1,4 +1,4 @@
-﻿namespace TicTacToe_De_Leon
+﻿namespace TicTacToe
 {
     partial class Form1
     {
